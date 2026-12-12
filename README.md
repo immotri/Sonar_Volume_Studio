@@ -2,6 +2,8 @@
 
 Scientific 3D visualisation and interpretation of sediment sonar and geophysical data volumes.
 
+[Launch Sonar Volume Studio](https://immotri.github.io/Sonar_Volume_Studio/) · [Online user guide](https://immotri.github.io/Sonar_Volume_Studio/readme.html)
+
 ## Version 2.0 — Scientific Edition
 
 A standalone browser application. Download `index.html` and open it in a WebGL 2 capable browser (Chrome or Edge recommended, hardware acceleration enabled). Data processing is local.
